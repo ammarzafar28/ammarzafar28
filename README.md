@@ -8,7 +8,7 @@ Software engineer building production systems and AI products.
 
 Both repos are private, so the case studies walk through the design, the trade-offs and what I learned.
 
-Checkout my portfolio and resume here.
+Check out my portfolio and resume here.
 🌐 [Portfolio](https://ammarzafar.vercel.app) · 📄 [Resume](https://ammarzafar.vercel.app/resume)
 
 Let's connect on LinkedIn!
