@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Ammar 👋
 
-<!--
-**ammarzafar28/ammarzafar28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer building production systems and AI products.
 
-Here are some ideas to get you started:
+**What I've built**
+- **[CourtVision](https://ammarzafar.vercel.app/projects/courtvision)** · NBA win predictions graded in public, with Dime, an AI assistant that answers from the app's own data. Spring Boot, React, AWS, Terraform.
+- **[Craive](https://ammarzafar.vercel.app/projects/craive)** · turns a food craving into a lighter order or a healthier recipe. Next.js, Supabase, Claude API, SwiftUI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Both repos are private, so the case studies walk through the design, the trade-offs and what I learned.
+
+Checkout my portfolio and resume here.
+🌐 [Portfolio](https://ammarzafar.vercel.app) · 📄 [Resume](https://ammarzafar.vercel.app/resume)
+
+Let's connect on LinkedIn!
+💼 [LinkedIn](https://www.linkedin.com/in/ammar-z/)
